@@ -517,7 +517,7 @@ fun CasaHubScreen(
                                         fontWeight = FontWeight.Bold
                                     )
                                     Text(
-                                        text = "Toque aqui ou diga "Ok Google" com sua assinatura",
+                                        text = "Toque aqui ou diga 'Ok Google' com sua assinatura",
                                         color = Color(0xFFDBEAFE),
                                         fontSize = 13.sp
                                     )
