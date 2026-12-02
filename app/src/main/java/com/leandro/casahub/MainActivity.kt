@@ -269,7 +269,7 @@ fun CasaHubScreen(
                     )
                     Spacer(Modifier.width(10.dp))
                     Text(
-                        text = "CENTRAL DA SALA • Diga "Ok Google" a qualquer momento",
+                        text = "CENTRAL DA SALA • Diga 'Ok Google' a qualquer momento",
                         color = Color(0xFF94A3B8),
                         fontSize = 14.sp,
                         fontWeight = FontWeight.Medium
